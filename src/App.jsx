@@ -1,7 +1,5 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 
- const GROQ_KEY = import.meta.env.VITE_GROQ_API_KEY;
-
 const C = {
   bg:"#07080f", surface:"#0d1018", card:"#111520", border:"#1c2232",
   teal:"#3de8df", purple:"#9b7dff", amber:"#ffb740", pink:"#ff6eb4",
@@ -352,22 +350,23 @@ Rispondi SOLO con JSON valido senza markdown:
 {"calories":0,"protein":0,"carbs":0,"fat":0,"note":""}`;
 
     try {
-      const model = photo ? "meta-llama/llama-4-scout-17b-16e-instruct" : "llama3-8b-8192";
-      const content = photo
-        ? [{ type:"text",text:prompt },{ type:"image_url",image_url:{ url:photo } }]
-        : prompt;
-
-      const res = await fetch("https://api.groq.com/openai/v1/chat/completions",{
-        method:"POST",
-        headers:{ "Content-Type":"application/json", "Authorization":`Bearer ${GROQ_KEY}` },
-        body:JSON.stringify({ model, max_tokens:200, temperature:0, messages:[{ role:"user", content }] }),
+      const res = await fetch("https://api.anthropic.com/v1/messages", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          model: "claude-sonnet-4-20250514",
+          max_tokens: 200,
+          messages: [{ role: "user", content: photo
+            ? [{ type:"text", text:prompt }, { type:"image", source:{ type:"base64", media_type:"image/jpeg", data:photo.split(",")[1] } }]
+            : prompt
+          }],
+        }),
       });
 
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       if (data.error) throw new Error(data.error.message);
-
-      const raw = data.choices?.[0]?.message?.content || "";
+      const raw = data.content?.map(b => b.text || "").join("") || "";
       const match = raw.match(/\{[\s\S]*?\}/);
       if (!match) throw new Error("No JSON");
       const parsed = JSON.parse(match[0]);
@@ -618,5 +617,4 @@ Rispondi SOLO con JSON valido senza markdown:
       `}</style>
     </div>
   );
-          }
-                                                                                                                                                         
+                     }
