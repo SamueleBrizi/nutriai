@@ -29,7 +29,7 @@ fs.copyFileSync(nm("react/umd/react.production.min.js"), path.join(out, "vendor/
 fs.copyFileSync(nm("react-dom/umd/react-dom.production.min.js"), path.join(out, "vendor/react-dom.production.min.js"));
 for (const f of ["manifest.webmanifest", "register-sw.js"]) fs.copyFileSync(path.join(root, "build/pwa", f), path.join(out, f));
 fs.copyFileSync(path.join(root, "build/pwa/index.template.html"), path.join(out, "index.html"));
-execSync(`python3 -I tools/makeIcons.py ${path.join(out, "icons")}`, { cwd: root, stdio: "pipe" });
+try { execSync(`python3 -I tools/makeIcons.py ${path.join(out, "icons")}`, { cwd: root, stdio: "pipe" }); } catch (e) { console.error(String(e.stderr)); throw e; }
 
 // service worker: elenco file + versione = hash del contenuto (cambia a ogni aggiornamento dell'app)
 const files = ["./", "index.html", "app.js", "usda-data.js", "register-sw.js", "manifest.webmanifest", "vendor/react.production.min.js", "vendor/react-dom.production.min.js",

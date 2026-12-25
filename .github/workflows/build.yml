@@ -28,7 +28,7 @@ jobs:
 
       - name: Crea l'app web (JS compilato, dati, icone)
         run: |
-          pip install pillow
+          python3 -m pip install pillow
           NODE_PATH=$PWD/node_modules node tools/buildPwa.mjs web-dist
 
       - name: Copia l'app dentro l'APK
