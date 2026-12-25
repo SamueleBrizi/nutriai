@@ -1,0 +1,28 @@
+/* secondiPesce.js — secondi piatti a base di pesce e frutti di mare
+   portion = porzione standard in grammi usata come default senza quantità indicata */
+export const SECONDI_PESCE_FOODS = [
+  { kind:"weight", label:"Salmone", aliases:["salmone"], kcal:208, p:20, c:0, f:13, portion:150 },
+  { kind:"weight", label:"Tonno", aliases:["tonno fresco","tonno"], kcal:144, p:23.3, c:0, f:4.9, portion:150, cooked:{ kcal:184, p:29.9, c:0, f:6.3 } },
+  { kind:"weight", label:"Branzino", aliases:["branzino"], kcal:97, p:18, c:0, f:2.5, portion:200 },
+  { kind:"weight", label:"Orata", aliases:["orata"], kcal:121, p:20, c:0, f:4, portion:200 },
+  { kind:"weight", label:"Merluzzo", aliases:["merluzzo"], kcal:82, p:18, c:0, f:0.7, portion:180 },
+  { kind:"weight", label:"Trota", aliases:["trota"], kcal:119, p:20, c:0, f:4, portion:180 },
+  { kind:"weight", label:"Sgombro", aliases:["sgombro"], kcal:205, p:19, c:0, f:14, portion:150 },
+  { kind:"weight", label:"Gamberi", aliases:["gamberi","gamberetti"], kcal:85, p:20.1, c:0, f:0.5, portion:150, cooked:{ kcal:99, p:24, c:0.2, f:0.3 } },
+  { kind:"weight", label:"Calamari", aliases:["calamari"], kcal:92, p:16, c:3, f:1.4, portion:150 },
+  { kind:"weight", label:"Polpo", aliases:["polpo"], kcal:82, p:15, c:2.2, f:1, portion:150 },
+  { kind:"weight", label:"Cozze", aliases:["cozze"], kcal:86, p:12, c:4, f:2.2, portion:250 },
+  { kind:"weight", label:"Vongole", aliases:["vongole"], kcal:74, p:12.8, c:2.6, f:1, portion:250 },
+  { kind:"weight", label:"Pesce spada", aliases:["pesce spada"], kcal:144, p:20, c:0, f:6, portion:150 },
+  { kind:"weight", label:"Baccalà", aliases:["baccala"], kcal:105, p:23, c:0, f:0.8, portion:180 },
+  { kind:"weight", label:"Frittura di pesce", aliases:["frittura di pesce","fritto misto"], kcal:220, p:16, c:12, f:12, portion:200 },
+  { kind:"weight", label:"Pesce al forno", aliases:["pesce al forno","pesce"], kcal:140, p:24, c:0, f:5, portion:180 },
+  { kind:"weight", label:"Ceviche", aliases:["ceviche"], kcal:95, p:15, c:4, f:2, portion:150 },
+  { kind:"weight", label:"Sushi (misto)", aliases:["sushi"], kcal:150, p:6, c:30, f:1, portion:250 },
+  { kind:"piece",  label:"Nigiri", aliases:["nigiri"], pieceGrams:25, kcal:40, p:3, c:6, f:0.3 },
+  { kind:"piece",  label:"Sashimi (porzione)", aliases:["sashimi"], pieceGrams:15, kcal:25, p:4.5, c:0, f:0.8 },
+  { kind:"piece",  label:"Maki roll", aliases:["maki"], pieceGrams:30, kcal:40, p:1.5, c:8, f:0.3 },
+  { kind:"weight", label:"Uramaki / California roll", aliases:["uramaki","california roll"], kcal:140, p:5, c:20, f:4, portion:200 },
+  { kind:"piece",  label:"Temaki", aliases:["temaki"], pieceGrams:100, kcal:160, p:7, c:25, f:3 },
+  { kind:"weight", label:"Poke bowl", aliases:["poke bowl","poke"], kcal:140, p:10, c:16, f:4, portion:350 },
+];

@@ -1,0 +1,30 @@
+/* secondiCarne.js — secondi piatti a base di carne e salumi
+   portion = porzione standard in grammi usata come default senza quantità indicata */
+export const SECONDI_CARNE_FOODS = [
+  { kind:"weight", label:"Petto di pollo", aliases:["petto di pollo","pollo"], kcal:100, p:23.3, c:0, f:0.8, portion:150, cooked:{ kcal:165, p:31, c:0, f:3.6 } },
+  { kind:"weight", label:"Cosciotto di pollo", aliases:["cosciotto di pollo","coscia di pollo"], kcal:121, p:19.7, c:0, f:4.1, portion:150, cooked:{ kcal:209, p:26, c:0, f:11 } },
+  { kind:"weight", label:"Pollo al curry", aliases:["pollo al curry"], kcal:165, p:14, c:8, f:9, portion:250 },
+  { kind:"weight", label:"Pollo alle mandorle", aliases:["pollo alle mandorle"], kcal:220, p:18, c:9, f:13, portion:250 },
+  { kind:"weight", label:"Spezzatino", aliases:["spezzatino"], kcal:160, p:20, c:3, f:7, portion:250 },
+  { kind:"weight", label:"Bistecca di manzo", aliases:["bistecca","manzo","bistecca di manzo"], kcal:139, p:21.9, c:0, f:5.7, portion:200, cooked:{ kcal:250, p:26, c:0, f:17 } },
+  { kind:"piece",  label:"Hamburger di manzo", aliases:["hamburger di manzo","polpetta di carne"], pieceGrams:120, kcal:280, p:20, c:0, f:22 },
+  /* una polpetta ~43 g: 81 kcal (fatsecret, generico) – 123 kcal (dica33: 287 kcal/100g, fritta); valore intermedio */
+  { kind:"piece",  label:"Polpetta di carne", aliases:["polpette","polpetta"], pieceGrams:43, defaultCount:3, kcal:95, p:8, c:4, f:5.5, sauceable:true },
+  { kind:"weight", label:"Salsiccia", aliases:["salsiccia"], kcal:280, p:14, c:1, f:25, portion:150 },
+  { kind:"weight", label:"Arrosto", aliases:["arrosto"], kcal:190, p:27, c:0, f:9, portion:150 },
+  { kind:"piece",  label:"Cotoletta alla milanese", aliases:["cotoletta alla milanese","cotoletta"], pieceGrams:150, kcal:350, p:25, c:18, f:19 },
+  { kind:"weight", label:"Scaloppine", aliases:["scaloppine"], kcal:175, p:25, c:3, f:7, portion:150 },
+  { kind:"weight", label:"Vitello tonnato", aliases:["vitello tonnato"], kcal:180, p:20, c:2, f:10, portion:150 },
+  { kind:"weight", label:"Agnello", aliases:["agnello"], kcal:294, p:25, c:0, f:21, portion:150 },
+  { kind:"weight", label:"Tacchino", aliases:["tacchino","petto di tacchino"], kcal:114, p:23.5, c:0, f:1.9, portion:150, cooked:{ kcal:135, p:29, c:0, f:1.7 } },
+  { kind:"weight", label:"Maiale / lonza", aliases:["maiale","lonza di maiale","filetto di maiale"], kcal:134, p:21.2, c:0, f:4.9, portion:150, cooked:{ kcal:201, p:27.5, c:0, f:9.2 } },
+  { kind:"weight", label:"Anatra", aliases:["anatra","anatra alla pechinese"], kcal:337, p:19, c:0, f:28, portion:150 },
+  { kind:"weight", label:"Coniglio", aliases:["coniglio"], kcal:136, p:20.1, c:0, f:5.6, portion:150, cooked:{ kcal:173, p:21, c:0, f:9 } },
+  { kind:"weight", label:"Prosciutto crudo", aliases:["prosciutto crudo"], kcal:215, p:28, c:0, f:11, portion:50 },
+  { kind:"weight", label:"Prosciutto cotto", aliases:["prosciutto cotto","prosciutto"], kcal:138, p:15.7, c:1.7, f:7.6, portion:50 },
+  { kind:"weight", label:"Bresaola", aliases:["bresaola"], kcal:151, p:32, c:0.4, f:2.6, portion:50 },
+  { kind:"weight", label:"Speck", aliases:["speck"], kcal:280, p:23, c:0.5, f:20, portion:50 },
+  { kind:"weight", label:"Mortadella", aliases:["mortadella"], kcal:288, p:15, c:2, f:25, portion:50 },
+  { kind:"weight", label:"Salame", aliases:["salame"], kcal:380, p:22, c:1, f:32, portion:50 },
+  { kind:"weight", label:"Bacon / pancetta", aliases:["bacon","pancetta"], kcal:417, p:13, c:1, f:40, portion:30 },
+];

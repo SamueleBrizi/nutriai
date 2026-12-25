@@ -1,0 +1,27 @@
+/* dolciSnack.js — dolci, dessert e snack salati
+   Biscotti, cracker, taralli e grissini sono "piece" (pieceGrams = peso di un singolo pezzo,
+   defaultCount = quanti pezzi assumere senza quantità indicata), così "3 biscotti" = 3 pezzi reali. */
+export const DOLCI_SNACK_FOODS = [
+  { kind:"piece",  label:"Barretta proteica", aliases:["barretta proteica"], pieceGrams:60, kcal:200, p:20, c:15, f:7 },
+  { kind:"weight", label:"Cioccolato fondente", aliases:["cioccolato fondente"], kcal:546, p:7.8, c:46, f:31, portion:25 },
+  { kind:"weight", label:"Cioccolato al latte", aliases:["cioccolato al latte","cioccolato"], kcal:535, p:7.6, c:59, f:30, portion:25 },
+  { kind:"piece",  label:"Biscotto", aliases:["biscotti","biscotto"], pieceGrams:10, defaultCount:3, kcal:43,   p:0.6,  c:7,    f:1.4 },
+  { kind:"weight", label:"Gelato", aliases:["gelato"], kcal:207, p:3.5, c:24, f:11, portion:100 },
+  { kind:"piece",  label:"Tiramisù", aliases:["tiramisu"], pieceGrams:120, kcal:330, p:6, c:30, f:20 },
+  { kind:"weight", label:"Torta", aliases:["torta"], kcal:350, p:5, c:50, f:15, portion:100 },
+  { kind:"weight", label:"Crostata", aliases:["crostata"], kcal:370, p:5, c:55, f:14, portion:100 },
+  { kind:"weight", label:"Cheesecake", aliases:["cheesecake"], kcal:321, p:5.5, c:26, f:22, portion:100 },
+  { kind:"piece",  label:"Brownie", aliases:["brownie"], pieceGrams:60, kcal:260, p:3, c:32, f:14 },
+  { kind:"piece",  label:"Donut", aliases:["donut","ciambella fritta"], pieceGrams:60, kcal:260, p:3, c:30, f:14 },
+  { kind:"piece",  label:"Cannolo siciliano", aliases:["cannolo","cannolo siciliano"], pieceGrams:80, kcal:280, p:5, c:34, f:14 },
+  { kind:"piece",  label:"Sfogliatella", aliases:["sfogliatella"], pieceGrams:90, kcal:330, p:6, c:36, f:18 },
+  { kind:"piece",  label:"Babà", aliases:["baba"], pieceGrams:80, kcal:220, p:3, c:28, f:9 },
+  { kind:"piece",  label:"Bomboloni", aliases:["bombolone","bomboloni"], pieceGrams:70, kcal:270, p:4, c:32, f:14 },
+  { kind:"weight", label:"Panettone", aliases:["panettone"], kcal:333, p:7, c:51, f:11, portion:80 },
+  { kind:"weight", label:"Pandoro", aliases:["pandoro"], kcal:405, p:7, c:51, f:19, portion:80 },
+  { kind:"weight", label:"Patatine in busta", aliases:["patatine in busta","patatine"], kcal:536, p:6.6, c:53, f:35, portion:50 },
+  { kind:"weight", label:"Popcorn", aliases:["popcorn"], kcal:387, p:12, c:78, f:4.3, portion:50 },
+  { kind:"piece",  label:"Cracker", aliases:["cracker"], pieceGrams:3, defaultCount:6, kcal:12.9, p:0.27, c:2.1, f:0.36 },
+  { kind:"piece",  label:"Tarallo", aliases:["taralli","tarallo"], pieceGrams:8, defaultCount:4, kcal:36.8, p:0.72, c:4.8, f:1.6 },
+  { kind:"piece",  label:"Grissino", aliases:["grissini","grissino"], pieceGrams:3, defaultCount:5, kcal:12.3, p:0.33, c:2.16, f:0.27 },
+];
