@@ -31,13 +31,16 @@ jobs:
           python3 -m pip install pillow
           NODE_PATH=$PWD/node_modules node tools/buildPwa.mjs web-dist
 
-      - name: Copia l'app dentro l'APK
+      - name: Copia l'app dentro l'APK e prepara il pacchetto di aggiornamento
         run: |
           W=android/app/src/main/assets/web
           rm -rf $W && mkdir -p $W
           cp -r web-dist/. $W/
           rm -f $W/sw.js $W/register-sw.js
           sed -i '/register-sw.js/d' $W/index.html
+          echo '{"web": ${{ github.run_number }}}' > $W/version.json
+          cp $W/version.json version.json
+          (cd $W && zip -qr "$GITHUB_WORKSPACE/web.zip" .)
           ls -R $W | head -40
 
       - uses: actions/setup-java@v4
@@ -67,6 +70,10 @@ jobs:
           name: NutriAI 1.0.${{ github.run_number }}
           body: |
             Scarica **NutriAI.apk** qui sotto e installalo sul telefono.
-            Per aggiornare: installa il nuovo APK sopra a quello vecchio, profilo e pasti restano.
+            L'app si aggiorna da sola: all'apertura scarica l'ultima versione (web.zip) se online.
+            Serve reinstallare l'APK solo se cambia la parte Android.
           make_latest: true
-          files: NutriAI.apk
+          files: |
+            NutriAI.apk
+            web.zip
+            version.json
