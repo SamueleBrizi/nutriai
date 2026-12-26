@@ -20,14 +20,14 @@ MODULES=(
   data/foods/colazione.js data/foods/primi.js data/foods/pastaRipiena.js data/foods/secondiCarne.js data/foods/secondiPesce.js
   data/foods/contorni.js data/foods/legumi.js data/foods/paneLievitati.js data/foods/formaggi.js
   data/foods/frutta.js data/foods/fruttaSecca.js data/foods/dolciSnack.js data/foods/bevande.js
-  data/foods/condimenti.js data/foods/internazionale.js data/foods/index.js
+  data/foods/condimenti.js data/foods/internazionale.js data/foods/prodottiComuni.js data/foods/index.js
   data/theme.js
   data/translations/itEn.js
-  utils/helpers.js utils/textUtils.js utils/units.js utils/textCleaner.js utils/mealMath.js utils/sanity.js utils/modifiers.js utils/foodIndex.js utils/searchEngine.js utils/quantity.js utils/usdaMatcher.js utils/nutritionEngine.js utils/mealBuilder.js utils/storage.js utils/image.js utils/cloudSync.js
+  utils/helpers.js utils/textUtils.js utils/units.js utils/textCleaner.js utils/mealMath.js utils/sanity.js utils/openFoodFacts.js utils/modifiers.js utils/foodIndex.js utils/searchEngine.js utils/quantity.js utils/usdaMatcher.js utils/nutritionEngine.js utils/mealBuilder.js utils/storage.js utils/image.js utils/cloudSync.js
   hooks/useAppData.js
   components/Atoms.jsx components/Rings.jsx components/MealItemsEditor.jsx components/MealCard.jsx components/WaterTracker.jsx
   components/SetupScreen.jsx components/BootScreen.jsx components/Toast.jsx components/Header.jsx
-  components/MealInput.jsx components/TodayTab.jsx components/HistoryTab.jsx components/SettingsModal.jsx
+  components/ProductSearch.jsx components/MealInput.jsx components/TodayTab.jsx components/HistoryTab.jsx components/SettingsModal.jsx
   components/GlobalStyles.jsx
   App.jsx
 )

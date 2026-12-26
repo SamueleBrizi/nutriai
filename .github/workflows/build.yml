@@ -25,6 +25,8 @@ jobs:
         run: |
           node tests/engine.test.mjs
           node tests/reference.test.mjs
+          node tests/consistency.test.mjs
+          node tests/off.test.mjs
 
       - name: Crea l'app web (JS compilato, dati, icone)
         run: |

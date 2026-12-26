@@ -2,7 +2,7 @@
 import { useState, useCallback } from "react";
 import { C } from "./data/theme.js";
 import { safeNum, calcStreak } from "./utils/helpers.js";
-import { buildMeal } from "./utils/mealBuilder.js";
+import { buildMeal, buildProductMeal } from "./utils/mealBuilder.js";
 import { useAppData } from "./hooks/useAppData.js";
 import { SetupScreen } from "./components/SetupScreen.jsx";
 import { BootScreen } from "./components/BootScreen.jsx";
@@ -30,6 +30,11 @@ export default function NutriAI() {
     if (r.warnings?.length) showToast(`⚠️ +${r.meal.calories} kcal – controlla: ${r.warnings[0]}`,"error");
     else showToast(`✅ +${r.meal.calories} kcal aggiunte`);
     return true;
+  };
+
+  const handleAddProduct = (product, grams, mealType) => {
+    const meal = buildProductMeal(product, grams, mealType);
+    data.addMeal(meal); showToast(`✅ +${meal.calories} kcal aggiunte`);
   };
 
   const handleDeleteMeal = (id) => { data.deleteMeal(id); showToast("🗑️ Pasto eliminato"); };
@@ -71,7 +76,7 @@ export default function NutriAI() {
           <TodayTab
             meals={data.meals} totals={totals} macros={macros} kcalGoal={kcalGoal}
             glasses={data.glasses} setGlasses={data.setGlasses}
-            onAddMeal={handleAddMeal} onDeleteMeal={handleDeleteMeal} onUpdateMeal={data.updateMeal}
+            onAddMeal={handleAddMeal} onAddProduct={handleAddProduct} onDeleteMeal={handleDeleteMeal} onUpdateMeal={data.updateMeal}
           />
         )}
         {tab==="storico" && <HistoryTab histDays={histDays} macros={macros} kcalGoal={kcalGoal} streak={streak}/>}

@@ -14,6 +14,7 @@ import { DOLCI_SNACK_FOODS } from "./dolciSnack.js";
 import { BEVANDE_FOODS } from "./bevande.js";
 import { CONDIMENTI_FOODS } from "./condimenti.js";
 import { INTERNAZIONALE_FOODS } from "./internazionale.js";
+import { PRODOTTI_COMUNI_FOODS } from "./prodottiComuni.js";
 
 export const FOOD_DB = [
   ...COLAZIONE_FOODS,
@@ -31,4 +32,5 @@ export const FOOD_DB = [
   ...BEVANDE_FOODS,
   ...CONDIMENTI_FOODS,
   ...INTERNAZIONALE_FOODS,
+  ...PRODOTTI_COMUNI_FOODS,
 ];

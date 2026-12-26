@@ -1,7 +1,7 @@
 /* colazione.js — alimenti e bevande tipici della colazione
    portion = porzione standard in grammi usata come default quando non viene indicata una quantità */
 export const COLAZIONE_FOODS = [
-  { kind:"piece",  label:"Cornetto", aliases:["cornetto vuoto","cornetto","croissant"], pieceGrams:50, kcal:230, p:5, c:26, f:12 },
+  { kind:"piece",  label:"Cornetto", aliases:["cornetto vuoto","cornetto","croissant","brioche","brioches","cornetti"], pieceGrams:50, kcal:230, p:5, c:26, f:12 },
   { kind:"piece",  label:"Cornetto alla crema", aliases:["cornetto alla crema"], pieceGrams:60, kcal:280, p:5, c:32, f:15 },
   { kind:"piece",  label:"Cornetto al cioccolato", aliases:["cornetto al cioccolato"], pieceGrams:60, kcal:290, p:5, c:33, f:16 },
   { kind:"piece",  label:"Caffè con latte", aliases:["caffe con latte","caffellatte","caffelatte"], pieceGrams:200, kcal:60, p:3, c:5, f:3 },
@@ -30,7 +30,7 @@ export const COLAZIONE_FOODS = [
   { kind:"weight", label:"Pane multicereale", aliases:["pane multicereale"], kcal:255, p:11, c:43, f:4.5, portion:50 },
   { kind:"piece",  label:"Bagel", aliases:["bagel"], pieceGrams:90, kcal:245, p:9, c:48, f:1.5 },
   { kind:"piece",  label:"Fetta biscottata", aliases:["fette biscottate","fetta biscottata"], pieceGrams:8, kcal:33, p:1, c:6, f:0.6 },
-  { kind:"piece",  label:"Toast / pane tostato", aliases:["pane tostato","toast"], pieceGrams:30, kcal:80, p:2.7, c:15, f:0.9 },
+  { kind:"piece",  label:"Toast / pane tostato", aliases:["pane tostato","pane in cassetta tostato"], pieceGrams:30, kcal:80, p:2.7, c:15, f:0.9 },
   { kind:"weight", label:"Marmellata", aliases:["marmellata","confettura"], kcal:250, p:0.4, c:65, f:0.1, portion:20 },
   { kind:"weight", label:"Miele", aliases:["miele"], kcal:304, p:0.3, c:82, f:0, portion:20 },
   { kind:"weight", label:"Nutella / crema alla nocciola", aliases:["nutella","crema alla nocciola","crema spalmabile"], kcal:539, p:6, c:57, f:31, portion:20 },

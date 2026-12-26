@@ -21,7 +21,7 @@ export const DOLCI_SNACK_FOODS = [
   { kind:"weight", label:"Pandoro", aliases:["pandoro"], kcal:405, p:7, c:51, f:19, portion:80 },
   { kind:"weight", label:"Patatine in busta", aliases:["patatine in busta","patatine"], kcal:536, p:6.6, c:53, f:35, portion:50 },
   { kind:"weight", label:"Popcorn", aliases:["popcorn"], kcal:387, p:12, c:78, f:4.3, portion:50 },
-  { kind:"piece",  label:"Cracker", aliases:["cracker"], pieceGrams:3, defaultCount:6, kcal:12.9, p:0.27, c:2.1, f:0.36 },
+  { kind:"piece",  label:"Cracker", aliases:["cracker","crackers"], pieceGrams:3, defaultCount:6, kcal:12.9, p:0.27, c:2.1, f:0.36 },
   { kind:"piece",  label:"Tarallo", aliases:["taralli","tarallo"], pieceGrams:8, defaultCount:4, kcal:36.8, p:0.72, c:4.8, f:1.6 },
   { kind:"piece",  label:"Grissino", aliases:["grissini","grissino"], pieceGrams:3, defaultCount:5, kcal:12.3, p:0.33, c:2.16, f:0.27 },
 ];

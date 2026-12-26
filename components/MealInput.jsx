@@ -2,12 +2,14 @@
 import { useState, useRef } from "react";
 import { C, MEAL_META, QUICK_ADDS } from "../data/theme.js";
 import { compressImage } from "../utils/image.js";
+import { ProductSearch } from "./ProductSearch.jsx";
 
-export function MealInput({ onSubmit }) {
+export function MealInput({ onSubmit, onAddProduct }) {
   const [input,setInput]               = useState("");
   const [mealType,setMealType]         = useState("pranzo");
   const [quickVisible,setQuickVisible] = useState(false);
   const [photo,setPhoto]               = useState(null);
+  const [showProduct,setShowProduct]   = useState(false);
   const fileRef = useRef(null);
 
   const submit = (text) => {
@@ -75,12 +77,17 @@ export function MealInput({ onSubmit }) {
           width:50,height:50,flexShrink:0,background:photo?`${C.teal}20`:"#0a0c14",border:`1px solid ${photo?C.teal:C.border}`,
           borderRadius:13,cursor:"pointer",fontSize:22,display:"flex",alignItems:"center",justifyContent:"center",transition:"all .2s",
         }} title="Allega una foto al diario (non analizzata)">📷</button>
+        <button onClick={()=>setShowProduct(true)} style={{
+          width:50,height:50,flexShrink:0,background:"#0a0c14",border:`1px solid ${C.border}`,borderRadius:13,cursor:"pointer",fontSize:22,
+          display:"flex",alignItems:"center",justifyContent:"center",
+        }} title="Cerca un prodotto confezionato (nome o codice a barre)">🔎</button>
         <button onClick={()=>submit(input)} disabled={empty} style={{
           flex:1,height:50,background:empty?C.dim:`linear-gradient(135deg,${C.teal},${C.purple})`,border:"none",borderRadius:13,
           color:empty?C.muted:"#07080f",fontSize:15,fontWeight:700,cursor:empty?"not-allowed":"pointer",fontFamily:"inherit",transition:"all .2s",
           display:"flex",alignItems:"center",justifyContent:"center",gap:8,
         }}>✅ Aggiungi pasto</button>
       </div>
+      {showProduct && <ProductSearch onClose={()=>setShowProduct(false)} onAdd={(p,g)=>{ onAddProduct(p,g,mealType); setShowProduct(false); }}/>}
     </div>
   );
 }

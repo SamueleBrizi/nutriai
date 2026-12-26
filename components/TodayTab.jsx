@@ -6,7 +6,7 @@ import { WaterTracker } from "./WaterTracker.jsx";
 import { MealInput } from "./MealInput.jsx";
 import { MealCard } from "./MealCard.jsx";
 
-export function TodayTab({ meals, totals, macros, kcalGoal, glasses, setGlasses, onAddMeal, onDeleteMeal, onUpdateMeal }) {
+export function TodayTab({ meals, totals, macros, kcalGoal, glasses, setGlasses, onAddMeal, onAddProduct, onDeleteMeal, onUpdateMeal }) {
   return (
     <>
       <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:16}}>
@@ -40,7 +40,7 @@ export function TodayTab({ meals, totals, macros, kcalGoal, glasses, setGlasses,
         <WaterTracker glasses={glasses} setGlasses={setGlasses}/>
       </div>
 
-      <MealInput onSubmit={onAddMeal}/>
+      <MealInput onSubmit={onAddMeal} onAddProduct={onAddProduct}/>
 
       {meals.length>0 ? (
         <div>

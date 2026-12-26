@@ -3,7 +3,7 @@
 export const PANE_LIEVITATI_FOODS = [
   { kind:"weight", label:"Pizza margherita", aliases:["pizza margherita"], kcal:266, p:9.7, c:33, f:10, portion:300 },
   { kind:"weight", label:"Pizza marinara", aliases:["pizza marinara"], kcal:240, p:7, c:36, f:7, portion:280 },
-  { kind:"weight", label:"Pizza quattro formaggi", aliases:["pizza quattro formaggi"], kcal:290, p:13, c:30, f:14, portion:300 },
+  { kind:"weight", label:"Pizza quattro formaggi", aliases:["pizza quattro formaggi","pizza 4 formaggi","pizza ai 4 formaggi","pizza ai quattro formaggi"], kcal:290, p:13, c:30, f:14, portion:300 },
   { kind:"weight", label:"Pizza diavola", aliases:["pizza diavola"], kcal:280, p:11, c:31, f:12, portion:300 },
   { kind:"weight", label:"Pizza capricciosa", aliases:["pizza capricciosa"], kcal:270, p:11, c:31, f:11, portion:320 },
   { kind:"weight", label:"Pizza prosciutto e funghi", aliases:["pizza prosciutto e funghi"], kcal:265, p:12, c:30, f:10, portion:300 },
